@@ -1,0 +1,457 @@
+{
+  "_readme": "All website content lives in this file. Edit text here and the page updates. Icons are referenced by name (list in components/Icon.jsx). Empty strings hide optional items: social links, photo, logos, project images.",
+  "site": {
+    "name": "Rushabh Makwana",
+    "firstName": "Rushabh",
+    "initials": "RM",
+    "role": "Frontend Developer",
+    "url": "https://rushabh-makwana.vercel.app",
+    "description": "Rushabh Makwana is a Frontend Developer with 4+ years of experience building accessible, high-performance websites with TYPO3, Next.js and AI-assisted workflows.",
+    "keywords": [
+      "Rushabh Makwana",
+      "Frontend Developer",
+      "Accessibility",
+      "WCAG",
+      "TYPO3 Developer",
+      "Next.js",
+      "Page Speed Optimization",
+      "Generative AI",
+      "AI Agents",
+      "Cursor"
+    ],
+    "location": "Bhavnagar, Gujarat, India",
+    "email": "Rushabh.A2602@gmail.com",
+    "phone": "+91 70484 82130",
+    "photo": "",
+    "cvUrl": "/Rushabh-Makwana-CV.pdf",
+    "ogImage": ""
+  },
+  "socials": [
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": ""
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": ""
+    },
+    {
+      "name": "X",
+      "icon": "x",
+      "url": ""
+    },
+    {
+      "name": "Email",
+      "icon": "email",
+      "url": "mailto:Rushabh.A2602@gmail.com"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "#home"
+    },
+    {
+      "label": "About Me",
+      "href": "#about"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    },
+    {
+      "label": "My Work",
+      "href": "#work"
+    },
+    {
+      "label": "Contact Me",
+      "href": "#contact"
+    }
+  ],
+  "navCta": {
+    "label": "Hire me",
+    "href": "#contact"
+  },
+  "hero": {
+    "greeting": "Hi! I'm Rushabh",
+    "title": "Frontend Developer",
+    "tagline": "I build accessible, fast websites with TYPO3, Next.js and AI-assisted workflows.",
+    "badges": [
+      "Accessibility",
+      "TYPO3",
+      "Next.js",
+      "Generative AI",
+      "Cursor"
+    ],
+    "contactLabel": "Contact Me",
+    "cvLabel": "Download CV"
+  },
+  "about": {
+    "heading": "About me",
+    "paragraphs": [
+      "I'm a Frontend Developer with 4+ years of experience in frontend development and TYPO3. I'm a Senior Developer at Nitsan Technology in Bhavnagar, where I take client projects from the first design review all the way to launch.",
+      "Accessibility and performance are at the centre of my work. I carry out accessibility audits on client websites, and I built the Accesstive Accessibility Widget, which any site can add with a single line of JavaScript. I optimize sites to score 95+ in Performance and 100 in SEO, Accessibility and Best Practices on Google PageSpeed Insights.",
+      "I use Generative AI, AI Agents and Cursor across the whole delivery cycle: requirements, implementation planning, development, validation, debugging and delivery. It lets me spend less time on repetitive work and more on what makes a site reliable and scalable."
+    ],
+    "bold": [
+      "Frontend Developer",
+      "4+ years of experience",
+      "Senior Developer at Nitsan Technology",
+      "Accesstive Accessibility Widget",
+      "95+ in Performance",
+      "Generative AI, AI Agents and Cursor"
+    ],
+    "stats": [
+      {
+        "value": "4+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "95+",
+        "label": "PageSpeed Performance"
+      },
+      {
+        "value": "100",
+        "label": "Accessibility & SEO"
+      },
+      {
+        "value": "2",
+        "label": "Company Awards"
+      }
+    ]
+  },
+  "skills": {
+    "heading": "Skills & Tools",
+    "groups": [
+      {
+        "title": "Tech Stack",
+        "items": [
+          {
+            "name": "JavaScript",
+            "icon": "javascript",
+            "color": "#F7DF1E"
+          },
+          {
+            "name": "Next.js",
+            "icon": "nextjs",
+            "color": "currentColor"
+          },
+          {
+            "name": "Angular",
+            "icon": "angular",
+            "color": "#DD0031"
+          },
+          {
+            "name": "HTML",
+            "icon": "html",
+            "color": "#E34F26"
+          },
+          {
+            "name": "CSS",
+            "icon": "css",
+            "color": "#663399"
+          },
+          {
+            "name": "SCSS",
+            "icon": "sass",
+            "color": "#CC6699"
+          },
+          {
+            "name": "TYPO3",
+            "icon": "typo3",
+            "color": "#FF8700"
+          },
+          {
+            "name": "WordPress",
+            "icon": "wordpress",
+            "color": "#21759B"
+          },
+          {
+            "name": "Node.js",
+            "icon": "nodejs",
+            "color": "#5FA04E"
+          }
+        ]
+      },
+      {
+        "title": "Accessibility, AI & Tools",
+        "items": [
+          {
+            "name": "WCAG",
+            "icon": "accessibility",
+            "color": "#0F766E"
+          },
+          {
+            "name": "PageSpeed",
+            "icon": "speed",
+            "color": "#0F9D58"
+          },
+          {
+            "name": "Generative AI",
+            "icon": "ai",
+            "color": "#8B5CF6"
+          },
+          {
+            "name": "AI Agents",
+            "icon": "robot",
+            "color": "#0EA5E9"
+          },
+          {
+            "name": "Cursor",
+            "icon": "cursor",
+            "color": "currentColor"
+          },
+          {
+            "name": "Git",
+            "icon": "git",
+            "color": "#F05032"
+          },
+          {
+            "name": "GitLab CI/CD",
+            "icon": "gitlab",
+            "color": "#FC6D26"
+          },
+          {
+            "name": "Postman",
+            "icon": "postman",
+            "color": "#FF6C37"
+          },
+          {
+            "name": "Figma",
+            "icon": "figma",
+            "color": "#A259FF"
+          }
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Work Experience",
+    "items": [
+      {
+        "company": "Nitsan Technology",
+        "logo": "",
+        "url": "",
+        "type": "Full-time",
+        "location": "Bhavnagar, Gujarat, India",
+        "role": "Senior Developer",
+        "start": "2023-04",
+        "end": "",
+        "highlights": [
+          "Carry out accessibility audits and built the Accesstive Accessibility Widget (dyslexia mode, low vision mode, sign language font, screen reader support, slow cursor).",
+          "Optimize sites to 95+ Performance and 100 SEO, Accessibility and Best Practices on PageSpeed Insights.",
+          "Deliver TYPO3 projects end to end with Fluid and TypoScript, from Figma/XD review to final handover.",
+          "Use Cursor and AI Agents to speed up development; build with JavaScript, SCSS, Next.js and GitLab CI/CD."
+        ]
+      },
+      {
+        "company": "Dashmesh Software Solutions",
+        "logo": "",
+        "url": "",
+        "type": "Full-time",
+        "location": "",
+        "role": "Developer",
+        "start": "2022-06",
+        "end": "2023-03",
+        "highlights": [
+          "Worked on the Simul TV project using Node.js and Angular.",
+          "Worked with an API gateway and tested APIs with Postman."
+        ]
+      }
+    ]
+  },
+  "awards": {
+    "heading": "Awards & Education",
+    "items": [
+      {
+        "icon": "trophy",
+        "title": "Shining Star Award",
+        "issuer": "Nitsan Technology",
+        "date": "2025"
+      },
+      {
+        "icon": "trophy",
+        "title": "Employee of the Month",
+        "issuer": "Nitsan Technology",
+        "date": "2024"
+      },
+      {
+        "icon": "education",
+        "title": "Master of Computer Applications (MCA)",
+        "issuer": "Maharaja Krishnakumarsinhji Bhavnagar University",
+        "date": "2022"
+      },
+      {
+        "icon": "education",
+        "title": "Bachelor of Computer Applications (BCA)",
+        "issuer": "Maharaja Krishnakumarsinhji Bhavnagar University",
+        "date": "2019"
+      }
+    ]
+  },
+  "work": {
+    "heading": "My Work",
+    "subtitle": "Projects I worked on at Nitsan Technology, handling project setup, typography and frontend implementation.",
+    "categories": [
+      "All",
+      "Accessibility",
+      "Products",
+      "Corporate",
+      "Manufacturing"
+    ],
+    "badgeLabels": {
+      "Accessibility": "Accessibility",
+      "Products": "Product",
+      "Corporate": "Corporate",
+      "Manufacturing": "Manufacturing"
+    },
+    "items": [
+      {
+        "title": "Accesstive",
+        "categories": [
+          "Accessibility",
+          "Products"
+        ],
+        "image": "",
+        "tile": {
+          "text": "A",
+          "from": "#14B8A6",
+          "to": "#0F766E"
+        },
+        "description": "Accessibility compliance SaaS that helps businesses make their websites accessible. I built the website.",
+        "tags": [
+          "Accessibility",
+          "SaaS",
+          "Frontend"
+        ],
+        "links": {
+          "live": "https://accesstive.com"
+        }
+      },
+      {
+        "title": "Accesstive Accessibility Widget",
+        "categories": [
+          "Accessibility",
+          "Products"
+        ],
+        "image": "",
+        "tile": {
+          "text": "a11y",
+          "from": "#8B5CF6",
+          "to": "#6D28D9"
+        },
+        "description": "A JavaScript widget any site can install with a single line of code. It adds a dyslexia mode, low vision mode, sign language font, screen reader support and a slow cursor.",
+        "tags": [
+          "JavaScript",
+          "WCAG",
+          "Screen readers"
+        ],
+        "links": {
+          "live": "https://accesstive.com"
+        }
+      },
+      {
+        "title": "T3Planet",
+        "categories": [
+          "Products"
+        ],
+        "image": "",
+        "tile": {
+          "text": "T3",
+          "from": "#FB923C",
+          "to": "#EA580C"
+        },
+        "description": "TYPO3 shop for extensions, templates, AI add-ons and hosting.",
+        "tags": [
+          "TYPO3",
+          "E-commerce"
+        ],
+        "links": {
+          "live": "https://t3planet.de"
+        }
+      },
+      {
+        "title": "Century Casinos",
+        "categories": [
+          "Corporate"
+        ],
+        "image": "",
+        "tile": {
+          "text": "CC",
+          "from": "#F43F5E",
+          "to": "#9F1239"
+        },
+        "description": "Corporate website for a Nasdaq-listed casino company.",
+        "tags": [
+          "Corporate",
+          "TYPO3"
+        ],
+        "links": {
+          "live": "https://cnty.com"
+        }
+      },
+      {
+        "title": "CW Bearing",
+        "categories": [
+          "Manufacturing"
+        ],
+        "image": "",
+        "tile": {
+          "text": "CW",
+          "from": "#38BDF8",
+          "to": "#0369A1"
+        },
+        "description": "Multi-language website for a bearing manufacturer, with an online quote configurator.",
+        "tags": [
+          "Multi-language",
+          "Configurator"
+        ],
+        "links": {
+          "live": "https://cwbearing.de"
+        }
+      },
+      {
+        "title": "KBB Turbo",
+        "categories": [
+          "Manufacturing"
+        ],
+        "image": "",
+        "tile": {
+          "text": "KBB",
+          "from": "#FBBF24",
+          "to": "#B45309"
+        },
+        "description": "Website for a turbocharger manufacturer.",
+        "tags": [
+          "Manufacturing"
+        ],
+        "links": {
+          "live": "https://kbb-turbo.com"
+        }
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "subtitle": "Have a project, a role, or a question about accessibility or page speed? Send me a message.",
+    "form": {
+      "namePlaceholder": "Enter your name",
+      "emailPlaceholder": "Enter your email",
+      "messagePlaceholder": "Enter your message",
+      "submitLabel": "Submit now",
+      "sendingLabel": "Sending…",
+      "successMessage": "Thanks! Your message has been sent.",
+      "errorMessage": "Something went wrong. Please email me directly instead."
+    }
+  },
+  "footer": {
+    "copyright": "All rights reserved."
+  },
+  "notFound": {
+    "heading": "Page not found",
+    "text": "The page you're looking for doesn't exist or may have moved.",
+    "button": "Back to home"
+  }
+}
