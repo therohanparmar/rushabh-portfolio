@@ -12,7 +12,7 @@ export default function Avatar({ className = "", rounded = "rounded-full", prior
   }
   return (
     <div
-      className={`grid place-items-center bg-gradient-to-br from-brand to-teal-900 ${rounded} ${className}`}
+      className={`grid place-items-center bg-gradient-to-br from-brand to-slate-900 ${rounded} ${className}`}
       role="img"
       aria-label={site.name}
     >

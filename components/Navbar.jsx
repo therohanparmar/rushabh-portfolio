@@ -54,7 +54,7 @@ export default function Navbar() {
     <>
       {/* Soft colour glow behind the header (replaces a background image). */}
       <div className="pointer-events-none fixed inset-x-0 top-0 -z-10 h-72 dark:hidden" aria-hidden="true">
-        <div className="absolute -top-24 left-[15%] h-56 w-[40%] rounded-full bg-teal-200/50 blur-3xl" />
+        <div className="absolute -top-24 left-[15%] h-56 w-[40%] rounded-full bg-blue-200/50 blur-3xl" />
         <div className="absolute -top-24 right-[10%] h-56 w-[35%] rounded-full bg-amber-100/70 blur-3xl" />
       </div>
 
@@ -64,9 +64,8 @@ export default function Navbar() {
         }`}
       >
         <div className="flex items-center justify-between px-5 py-4 lg:px-8 xl:px-[8%]">
-          <a href="#home" className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
-            {site.firstName}
-            <span className="text-brand">.</span>
+          <a href="#home" className="whitespace-nowrap font-display text-xl font-semibold tracking-tight sm:text-2xl">
+            {site.name}
           </a>
 
           <nav aria-label="Primary" className="hidden md:block">

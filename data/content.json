@@ -20,9 +20,9 @@
       "Cursor"
     ],
     "location": "Bhavnagar, Gujarat, India",
-    "email": "Rushabh.A2602@gmail.com",
+    "email": "rushabh.a2602@gmail.com",
     "phone": "+91 70484 82130",
-    "photo": "",
+    "photo": "/profile.jpg",
     "cvUrl": "/Rushabh-Makwana-CV.pdf",
     "ogImage": ""
   },
@@ -30,7 +30,7 @@
     {
       "name": "LinkedIn",
       "icon": "linkedin",
-      "url": ""
+      "url": "https://www.linkedin.com/in/rushabhmakwana2602/"
     },
     {
       "name": "GitHub",
@@ -45,7 +45,7 @@
     {
       "name": "Email",
       "icon": "email",
-      "url": "mailto:Rushabh.A2602@gmail.com"
+      "url": "mailto:rushabh.a2602@gmail.com"
     }
   ],
   "nav": [
@@ -89,7 +89,7 @@
     "cvLabel": "Download CV"
   },
   "about": {
-    "heading": "About me",
+    "heading": "About Me",
     "paragraphs": [
       "I'm a Frontend Developer with 4+ years of experience in frontend development and TYPO3. I'm a Senior Developer at Nitsan Technology in Bhavnagar, where I take client projects from the first design review all the way to launch.",
       "Accessibility and performance are at the centre of my work. I carry out accessibility audits on client websites, and I built the Accesstive Accessibility Widget, which any site can add with a single line of JavaScript. I optimize sites to score 95+ in Performance and 100 in SEO, Accessibility and Best Practices on Google PageSpeed Insights.",
@@ -109,16 +109,12 @@
         "label": "Years Experience"
       },
       {
-        "value": "95+",
-        "label": "PageSpeed Performance"
+        "value": "11+",
+        "label": "Projects Completed"
       },
       {
-        "value": "100",
-        "label": "Accessibility & SEO"
-      },
-      {
-        "value": "2",
-        "label": "Company Awards"
+        "value": "7+",
+        "label": "Happy Clients"
       }
     ]
   },
@@ -232,8 +228,8 @@
     "items": [
       {
         "company": "Nitsan Technology",
-        "logo": "",
-        "url": "",
+        "logo": "/logos/nitsan.svg",
+        "url": "https://nitsantech.de/",
         "type": "Full-time",
         "location": "Bhavnagar, Gujarat, India",
         "role": "Senior Developer",
@@ -248,8 +244,8 @@
       },
       {
         "company": "Dashmesh Software Solutions",
-        "logo": "",
-        "url": "",
+        "logo": "/logos/dashmesh.png",
+        "url": "https://dashmeshsoftwaresolutions.com/",
         "type": "Full-time",
         "location": "",
         "role": "Developer",

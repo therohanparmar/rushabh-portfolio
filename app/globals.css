@@ -5,25 +5,25 @@
 /* Colour tokens (space-separated RGB so Tailwind's /opacity works).
    All text/background pairs meet WCAG AA contrast. */
 :root {
-  --canvas: 247 246 242;
+  --canvas: 248 250 252;
   --surface: 255 255 255;
-  --ink: 15 26 26;
-  --muted: 75 90 88;
-  --line: 226 224 216;
-  --brand: 15 118 110;
+  --ink: 15 23 42;
+  --muted: 71 85 105;
+  --line: 226 232 240;
+  --brand: 29 78 216;
   --brand-ink: 255 255 255;
   --accent: 180 83 9;
   color-scheme: light;
 }
 
 .dark {
-  --canvas: 11 19 18;
-  --surface: 18 29 28;
-  --ink: 232 239 238;
-  --muted: 157 176 173;
-  --line: 35 48 47;
-  --brand: 45 212 191;
-  --brand-ink: 4 32 28;
+  --canvas: 10 15 28;
+  --surface: 17 24 39;
+  --ink: 226 232 240;
+  --muted: 148 163 184;
+  --line: 30 41 59;
+  --brand: 96 165 250;
+  --brand-ink: 8 20 48;
   --accent: 251 191 36;
   color-scheme: dark;
 }
